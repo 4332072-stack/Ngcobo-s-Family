@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGCOBO's Family</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio autoplay loop>
+        <source src="music/african-music.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- PARTICLES -->
+    <div class="particles"></div>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">NGCOBO'S FAMILY</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Family</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#memories">Memories</a></li>
+            <li><a href="#izithakazelo">Izithakazelo</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="typing-text"></h1>
+
+            <p>
+                Built with love, unity, culture and legacy ❤️
+            </p>
+
+            <a href="#about" class="hero-btn">Enter Family Legacy</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <h2>About The NGCOBO Family</h2>
+
+        <div class="about-container">
+            <div class="about-card">
+                <p>
+                    The NGCOBO Family is built on love, strength,
+                    culture, unity and respect. Every family member
+                    carries a powerful story, a dream, and a beautiful
+                    connection that keeps our legacy alive forever.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <p>
+                    Together we celebrate memories, traditions,
+                    achievements and the beautiful bond that makes
+                    our family unique and unforgettable.
+                </p>
+            </div>
+        </div>
+    </section>
+
+<!-- GALLERY SECTION -->
+<section class="gallery" id="gallery">
+
+    <h2>NGCOBO Family Album ❤️</h2>
+
+    <div class="slider-container">
+
+        <!-- CARD 1 -->
+        <div class="family-card"
+        onclick="openPopup('1.jpeg',
+        'Father 👑',
+        'A true king, protector and powerful foundation of the family ❤️🔥')">
+
+            <img src="1.jpeg" alt="Father">
+
+            <div class="card-content">
+                <h3>Father 👑</h3>
+                <p>❤️ A true king, protector and powerful foundation of the family 🔥</p>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="family-card"
+        onclick="openPopup('2.jpeg',
+        'Mother ❤️',
+        'Her love, prayers and warmth keep the family united forever 🥹✨')">
+
+            <img src="2.jpeg" alt="Mother">
+
+            <div class="card-content">
+                <h3>Mother ❤️</h3>
+                <p>🥹 Her love, prayers and warmth keep the family united forever ✨</p>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="family-card"
+        onclick="openPopup('3.jpeg',
+        'Family Memories ❤️',
+        'Together we laugh, grow and create unforgettable memories 🌍✨')">
+
+            <img src="3.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🌍 Together we laugh, grow and create unforgettable memories ✨</p>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="family-card"
+        onclick="openPopup('4.jpeg',
+        'Family Love ❤️',
+        'Every smile in this picture tells a beautiful family story 🥹📸')">
+
+            <img src="4.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🥹 Every smile in this picture tells a beautiful family story 📸</p>
+            </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="family-card"
+        onclick="openPopup('5.jpeg',
+        'NGCOBO Family ❤️',
+        'Bound together by love, culture and respect forever 👨‍👩‍👧‍👦🔥')">
+
+            <img src="5.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>👨‍👩‍👧‍👦 Bound together by love, culture and respect forever 🔥</p>
+            </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="family-card"
+        onclick="openPopup('6.jpeg',
+        'Beautiful Moments ✨',
+        'The best memories are created when family comes together ❤️')">
+
+            <img src="6.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>✨ The best memories are created when family comes together ❤️</p>
+            </div>
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="family-card"
+        onclick="openPopup('7.jpeg',
+        'Family Unity ❤️',
+        'Different personalities, one powerful family bond 🤞🔥')">
+
+            <img src="7.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🤞 Different personalities, one powerful family bond 🔥</p>
+            </div>
+        </div>
+
+        <!-- CARD 8 -->
+        <div class="family-card"
+        onclick="openPopup('8.jpeg',
+        'Forever Connected ❤️',
+        'Distance may separate us, but love keeps us connected forever 🌍')">
+
+            <img src="8.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🌍 Distance may separate us, but love keeps us connected forever ❤️</p>
+            </div>
+        </div>
+
+        <!-- CARD 9 -->
+        <div class="family-card"
+        onclick="openPopup('9.jpeg',
+        'Luxury Memories ✨',
+        'Every family picture holds priceless memories 🖤👑')">
+
+            <img src="9.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🖤 Every family picture holds priceless memories 👑</p>
+            </div>
+        </div>
+
+        <!-- CARD 10 -->
+        <div class="family-card"
+        onclick="openPopup('10.jpeg',
+        'Happy Family ❤️',
+        'Love grows stronger when family stands together 🤍')">
+
+            <img src="10.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🤍 Love grows stronger when family stands together ❤️</p>
+            </div>
+        </div>
+
+        <!-- CARD 11 -->
+        <div class="family-card"
+        onclick="openPopup('11.jpeg',
+        'Family Legacy 🔥',
+        'Our roots are strong, beautiful and full of pride 🌳👑')">
+
+            <img src="11.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🌳 Our roots are strong, beautiful and full of pride 👑</p>
+            </div>
+        </div>
+
+        <!-- CARD 12 -->
+        <div class="family-card"
+        onclick="openPopup('12.jpeg',
+        'Golden Moments ✨',
+        'Moments like these become treasures for generations ❤️')">
+
+            <img src="12.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>✨ Moments like these become treasures for generations ❤️</p>
+            </div>
+        </div>
+
+        <!-- CARD 13 -->
+        <div class="family-card"
+        onclick="openPopup('13.jpeg',
+        'Family Joy 🥹',
+        'Smiles, laughter and happiness make this family beautiful ❤️')">
+
+            <img src="13.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🥹 Smiles, laughter and happiness make this family beautiful ❤️</p>
+            </div>
+        </div>
+
+        <!-- CARD 14 -->
+        <div class="family-card"
+        onclick="openPopup('14.jpeg',
+        'Together Forever ❤️',
+        'Through every season, family remains our safe place 🌍')">
+
+            <img src="14.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🌍 Through every season, family remains our safe place ❤️</p>
+            </div>
+        </div>
+
+        <!-- CARD 15 -->
+        <div class="family-card"
+        onclick="openPopup('15.jpeg',
+        'Pure Love ❤️',
+        'A family built with love can never be broken 🥹✨')">
+
+            <img src="15.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>🥹 A family built with love can never be broken ✨</p>
+            </div>
+        </div>
+
+        <!-- CARD 16 -->
+        <div class="family-card"
+        onclick="openPopup('16.jpeg',
+        'NGCOBO Legacy 👑',
+        'The NGCOBO family legacy will shine for generations to come 🔥❤️')">
+
+            <img src="16.jpeg" alt="Family">
+
+            <div class="card-content">
+                <p>👑 The NGCOBO family legacy will shine for generations to come 🔥❤️</p>
+            </div>
+        </div>
+        <!-- CARD 17 -->
+        <div class="family-card"
+         onclick="openPopup('17.jpeg',
+      'Beautiful Bond ❤️',
+     'Family is where love never ends and memories live forever 🥹✨')">
+
+     <img src="17.jpeg"Family">
+
+      <div class="card-content">
+        <p>🥹 Family is where love never ends and memories live forever ✨</p>
+        </div>
+    </div>
+
+<!-- CARD 18 -->
+<div class="family-card"
+onclick="openPopup('18.jpeg',
+'Family Happiness 🌍',
+'The greatest blessing in life is having a loving family ❤️👨‍👩‍👧‍👦')">
+
+<img src="18.jpeg" alt="Family">
+
+<div class="card-content">
+<p>👨‍👩‍👧‍👦 The greatest blessing in life is having a loving family ❤️</p>
+</div>
+</div>
+
+<!-- CARD 19 -->
+<div class="family-card"
+onclick="openPopup('19.jpeg',
+'Forever Love 👑',
+'Every picture carries a story filled with joy, unity and love 📸❤️')">
+
+<img src="19.jpeg" alt="Family">
+
+<div class="card-content">
+<p>📸 Every picture carries a story filled with joy, unity and love ❤️</p>
+</div>
+</div>
+
+<!-- CARD 20 -->
+<div class="family-card"
+onclick="openPopup('20.jpeg',
+'Family Strength 🔥',
+'Together we stand stronger, happier and more powerful forever 🤞👑')">
+
+<img src="20.jpeg" alt="Family">
+
+<div class="card-content">
+<p>🤞 Together we stand stronger, happier and more powerful forever 👑</p>
+</div>
+</div>
+
+<!-- CARD 21 -->
+<div class="family-card"
+onclick="openPopup('21.jpeg',
+'NGCOBO Pride ✨',
+'The beauty of family is seen through love, unity and togetherness ❤️🔥')">
+
+<img src="21.jpeg" alt="Family">
+
+<div class="card-content">
+<p>✨ The beauty of family is seen through love, unity and togetherness ❤️🔥</p>
+</div>
+    </div>
+
+<!-- CARD 22 -->
+<div class="family-card"
+onclick="openPopup('22.jpeg',
+'Family Forever ❤️',
+'Even through difficult moments, family remains our greatest strength 🕊️✨')">
+
+    <img src="22.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>🕊️ Even through difficult moments, family remains our greatest strength ✨</p>
+    </div>
+</div>
+
+<!-- CARD 23 -->
+<div class="family-card"
+onclick="openPopup('23.jpeg',
+'Endless Love 👑',
+'The memories we create together become treasures of the heart ❤️')">
+
+    <img src="23.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>❤️ The memories we create together become treasures of the heart 👑</p>
+    </div>
+</div>
+
+<!-- CARD 24 -->
+<div class="family-card"
+onclick="openPopup('24.jpeg',
+'Family Legacy 🌍',
+'Our family story is written with love, unity and unforgettable memories 📸')">
+
+    <img src="24.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>📸 Our family story is written with love, unity and unforgettable memories 🌍</p>
+    </div>
+</div>
+
+<!-- CARD 25 -->
+<div class="family-card"
+onclick="openPopup('25.jpeg',
+'Golden Family ✨',
+'Through every smile and every tear, love keeps us together forever ❤️')">
+
+    <img src="25.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>✨ Through every smile and every tear, love keeps us together forever ❤️</p>
+    </div>
+</div>
+
+<!-- CARD 26 -->
+<div class="family-card"
+onclick="openPopup('26.jpeg',
+'Beautiful Souls 🥹',
+'The people we love never truly leave our hearts 🕊️❤️')">
+
+    <img src="26.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>🕊️ The people we love never truly leave our hearts ❤️</p>
+    </div>
+</div>
+
+<!-- CARD 27 -->
+<div class="family-card"
+onclick="openPopup('27.jpeg',
+'Stronger Together 🔥',
+'Every generation adds beauty to the NGCOBO family legacy 👑')">
+
+    <img src="27.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>👑 Every generation adds beauty to the NGCOBO family legacy 🔥</p>
+    </div>
+</div>
+
+<!-- CARD 28 -->
+<div class="family-card"
+onclick="openPopup('28.jpeg',
+'Forever Memories ❤️',
+'Some moments may pass, but family memories live forever 🌸')">
+
+    <img src="28.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>🌸 Some moments may pass, but family memories live forever ❤️</p>
+    </div>
+</div>
+
+<!-- CARD 29 -->
+<div class="family-card"
+onclick="openPopup('29.jpeg',
+'Family Peace 🕊️',
+'Love and unity make every family gathering beautiful ✨')">
+
+    <img src="29.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>🕊️ Love and unity make every family gathering beautiful ✨</p>
+    </div>
+</div>
+
+<!-- CARD 30 -->
+<div class="family-card"
+onclick="openPopup('30.jpeg',
+'NGCOBO Forever 👑',
+'The NGCOBO family bond will shine through generations forever ❤️First borns🔥')">
+
+    <img src="30.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>👑 The NGCOBO family bond will shine through generations forever ❤️First borns🔥</p>
+    </div>
+</div>
+<!-- CARD 31 -->
+<div class="family-card"
+onclick="openPopup('31.jpeg',
+'Love Never Ends ❤️',
+'True family love continues shining even across generations 🕊️✨')">
+
+    <img src="31.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>🕊️ True family love continues shining even across generations ✨</p>
+    </div>
+</div>
+
+<!-- CARD 32 -->
+<div class="family-card"
+onclick="openPopup('32.jpeg',
+'Family Happiness 🌸',
+'Every family gathering creates moments our hearts will cherish forever ❤️')">
+
+    <img src="32.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>🌸 Every family gathering creates moments our hearts will cherish forever ❤️</p>
+    </div>
+</div>
+
+<!-- CARD 33 -->
+<div class="family-card"
+onclick="openPopup('33.jpeg',
+'Beautiful Together 👑',
+'The beauty of family is found in unity, laughter and unconditional love ✨')">
+
+    <img src="33.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>👑 The beauty of family is found in unity, laughter and unconditional love ✨</p>
+    </div>
+</div>
+
+<!-- CARD 34 -->
+<div class="family-card"
+onclick="openPopup('34.jpeg',
+'Family Strength 🔥',
+'No matter the storms of life, family always gives us strength ❤️')">
+
+    <img src="34.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>🔥 No matter the storms of life, family always gives us strength ❤️</p>
+    </div>
+</div>
+
+<!-- CARD 35 -->
+<div class="family-card"
+onclick="openPopup('35.jpeg',
+'NGCOBO Legacy Forever 👑',
+'Our family legacy will forever shine with love, pride and beautiful memories ❤️✨')">
+
+    <img src="35.jpeg" alt="Family">
+
+    <div class="card-content">
+        <p>👑 Our family legacy will forever shine with love, pride and beautiful memories ❤️✨</p>
+    </div>
+</div>
+</section>
+
+    <!-- MEMORIES SECTION -->
+    <section class="memories" id="memories">
+
+        <h2>Beautiful Memories</h2>
+
+        <div class="memory-box">
+            <p>
+                “Family means love, support, unity and forever memories.
+                Every smile, every laugh and every moment together
+                becomes part of our beautiful story.”
+            </p>
+        </div>
+
+        <div class="memory-box">
+            <p>
+                “No matter where life takes us,
+                the NGCOBO Family will always remain connected by love.”
+            </p>
+        </div>
+
+        <section class="memories" id="memories">
+
+    <h2>Beautiful Memories ❤️</h2>
+
+    <div class="memory-box">
+
+        <p style="font-family:'Times New Roman', serif; font-size:22px; line-height:2;">
+
+        🌸 Some of our loved ones may no longer walk beside us in this world, but their love remains alive within our hearts forever.<br><br>
+
+        🕊️ Every smile they shared, every hug they gave, and every beautiful memory we created together will forever remain part of our family story.<br><br>
+
+        ❤️ Though heaven has welcomed some of our family members, their presence still surrounds us through love, memories and prayers.<br><br>
+
+        ✨ We remember their laughter, their kindness, their wisdom and the joy they brought into our lives every single day.<br><br>
+
+        🌍 Family is not only about those who are physically here, but also about those whose love still lives deeply inside our souls.<br><br>
+
+        🥹 Even in moments of sadness, we remain strong because their love taught us unity, courage and togetherness.<br><br>
+
+        👑 The NGCOBO family legacy continues because of the beautiful foundation built by those who came before us.<br><br>
+
+        🌸 Memories never fade when they are carried with genuine love and appreciation.<br><br>
+
+        ❤️ We may miss them deeply, but we will forever celebrate the beautiful moments, lessons and love they gave us.<br><br>
+
+        🕊️ Until we meet again someday, your memories will forever shine brightly within the NGCOBO family. ❤️
+
+        </p>
+
+    </div>
+
+    <div class="memory-box">
+
+        <p style="font-family:'Times New Roman', serif;
+        font-size:28px;
+        font-weight:bold;
+        color:#8b6f47;">
+
+        “Family is a gift from God — a bond built through love, memories, sacrifice and unity that even time can never break.” ❤️👑
+
+        </p>
+
+    </div>
+
+    <section class="bible-verses">
+
+    <h2>Family Blessings ✨</h2>
+
+    <div class="memory-box">
+
+        <p style="
+        font-family:'Brush Script MT', cursive;
+        font-size:35px;
+        line-height:2;
+        color:#8b6f47;">
+
+        “As for me and my house,
+        we will serve the Lord.”
+        — Joshua 24:15 ✝️❤️
+
+        </p>
+
+    </div>
+
+    <div class="memory-box">
+
+        <p style="
+        font-family:'Brush Script MT', cursive;
+        font-size:35px;
+        line-height:2;
+        color:#8b6f47;">
+
+        “Above all, love each other deeply,
+        because love covers over a multitude of sins.”
+        — 1 Peter 4:8 ❤️🕊️
+
+        </p>
+
+    </div>
+
+    </section>
+
+    <!-- IZITHAKAZELO -->
+    <section class="izithakazelo" id="izithakazelo">
+
+        <div class="smoke"></div>
+
+        <h2>IZITHAKAZELO ZAKWA NGCOBO</h2>
+
+        <div class="clan-text">
+            <p>Mapholoba!</p>
+            <p>Mbele!</p>
+            <p>Maguya! Nyuswa kaDingila</p>
+            <p>KaNgcobo kaVumezitha</p>
+            <p>Ngcob’ omhlophe</p>
+            <p>Ozal’ uNgongoma</p>
+            <p>UNgongom’ azal’ ushangase</p>
+            <p>UMkeshana</p>
+            <p>Ngcob’ omhlophe, Mashiy’ amahle!</p>
+            <p>Angathi azoshumayela</p>
+            <p>Nin’ enibiye ngenkomo</p>
+            <p>Abafokazana bebiya ngamahlahla</p>
+            <p>Nin’ entatanyiswa</p>
+            <p>Njengabafazi ningebona</p>
+            <p>Mpaka ziyaphikisana</p>
+            <p>Ith’ enye yim’ igoso</p>
+            <p>Neny’ ithi yiyo</p>
+            <p>Yemese kaNyuswa</p>
+            <p>Nina bakaMbethe weqhina.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2>Contact The Family</h2>
+
+        <form>
+            <form action="https://formsubmit.co/kwanelegcabashe821@gmail.com" method="POST">
+
+    <input type="text"
+    name="name"
+    placeholder="Your Name"
+    required>
+
+    <input type="email"
+    name="email"
+    placeholder="Your Email"
+    required>
+
+    <textarea
+    name="message"
+    placeholder="Write your message..."
+    required></textarea>
+
+    <button type="submit">
+        Send Message ❤️
+    </button>
+
+    </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 NGCOBO's FAMILY | Built by Kwanele Rowen
+        </p>
+    </footer>
+
+    <!-- POPUP -->
+    <div class="popup" id="popup">
+
+        <span class="close-btn" onclick="closePopup()">×</span>
+
+        <img id="popup-img">
+
+        <h3 id="popup-title"></h3>
+
+        <p id="popup-message"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
